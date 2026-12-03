@@ -187,7 +187,7 @@ services:
 
   # Grafana MCP Server — LLM-powered observability queries
   mcp-grafana:
-    image: grafana/mcp-grafana:latest@sha256:63d4501d3166c2b9242d8a2b5b7df8892c59c6c477be3a2a61bcf8a252671f31
+    image: grafana/mcp-grafana:latest@sha256:fcdba8b0cbab05b26699f4d22747d44616da3e5258fb4d8a47342d73fdd95ebd
     container_name: mcp-grafana
     restart: unless-stopped
     networks:
